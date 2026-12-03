@@ -24,6 +24,10 @@ Open `index.html` for the overview.
 
 Every tutorial folder has `starter.sb3` (artwork, no code) and a `stepN.sb3` for the end of each step.
 
+## Starter packs
+
+[Starter packs](packs/index.html): sprites, sounds and a little code that already works, with ideas to add.
+
 ## Sprites
 
 [Effect Sprites](sprites/index.html): explosions, sparks, smoke, debris and a screen flash, each with its own sound
